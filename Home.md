@@ -11,3 +11,7 @@ This is a language server which can be used to add language support features for
 ## Reporting bugs
 
 If you find a bug, create an issue, but please give me as much information as possible. If it's not obvious, what's the cause of the problem, please include information, like the operating system, create screenshots or videos, or anything that might be helpful.
+
+## Useful resources
+
+* [HLSL documentation](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl)
