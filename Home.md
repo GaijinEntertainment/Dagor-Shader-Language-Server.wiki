@@ -22,3 +22,5 @@ If you find a bug, create an issue, but please give me as much information as po
 ## Useful resources
 
 * [HLSL documentation](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl)
+* [DirectX Shader Compiler Wiki](https://github.com/microsoft/DirectXShaderCompiler/wiki)
+* [DirectX Specs](https://microsoft.github.io/DirectX-Specs/)
