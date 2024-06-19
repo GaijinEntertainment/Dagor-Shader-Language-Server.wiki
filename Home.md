@@ -48,6 +48,7 @@ The Language Server Protocol is basically a specification which standardizes IDE
 * Add the workspace symbols feature. It works the same way as the document symbols, but for the whole workspace. Similar problem and solution like in rename and find all references.
 * Add code actions.
 * Add code lens: for example struct alignment and paddings or something similar.
+* Add half targets to snippets.
 * Optimization
 * Refactoring
 
